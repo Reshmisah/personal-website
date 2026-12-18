@@ -1,16 +1,65 @@
 
 ---
 import Layout from "../layouts/Layout.astro";
----				
+---
 
-<Layout title="Home | My Website">
+<Layout title="Home | Reshmi Sah |Frontend Developer">
+  <div class="container py-5">
+    <div class="row align-items-center min-vh-75 py-5">
+      <div class="col-lg-7">
+        <span class="badge bg-primary-subtle text-primary px-3 py-2 mb-3">
+          Welcome to my portfolio
+        </span>
 
-  <section class="container py-5">
-    <h1>Welcome to My Website</h1>
-    <p>This is my first Astro website.</p>
-    <button class="btn btn-primary">
-      Learn More
-    </button>
-  </section>
+        <h1 class="display-3 fw-bold">
+          Hi, I'm <span class="text-primary">Reshmi Sah</span>
+        </h1>
 
+        <h2 class="h3 text-secondary mt-3">Frontend Developer & IT Student</h2>
+        <p class="lead text-secondary mt-4">
+          I enjoy creating modern, responsive and user-friendly websites. I am
+          passionate about learning technology and developing my programming
+          skills.
+        </p>
+        <div class="d-flex gap-3 mt-4 flex-wrap">
+          <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-4">
+            View Projects
+          </a>
+
+          <a href="#contact" class="btn btn-outline-dark btn-lg rounded-pill px-4">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="d-flex gap-4 mt-5 fs-3">
+          <a href="https://github.com/" class="text-dark">
+            <i class="bi bi-github"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/feed/" class="text-dark">
+            <i class="bi bi-linkedin"></i>
+          </a>
+
+           <a href="https://facebook.com/" class="text-dark">
+            <i class="bi bi-facebook"></i>
+          </a>
+
+           <a href="https://instagram.com/" class="text-dark">
+            <i class="bi bi-instagram"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="col-lg-5 text-center mt-5 mt-lg-0">
+        <img
+          src="image/profile.webp"
+          alt="Reshmi Sah profile"
+          class="img-fluid rounded-4 shadow"
+          style="max-height: 420px;"
+        />
+      </div>
+    </div>
+   </div>
+    
 </Layout>
